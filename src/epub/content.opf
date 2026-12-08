@@ -31,9 +31,9 @@
 		<dc:title id="title">The Consolation of Philosophy</dc:title>
 		<meta property="file-as" refines="#title">Consolation of Philosophy, The</meta>
 		<dc:subject id="subject-1">Philosophy and religion</dc:subject>
-		<dc:subject id="subject-2">Happiness</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85100999</meta>
+		<dc:subject id="subject-2">Happiness</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85058807</meta>
 		<meta property="schema:genre">Philosophy</meta>
